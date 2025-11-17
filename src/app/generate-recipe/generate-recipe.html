@@ -1,0 +1,42 @@
+<section>
+    <h1 class="c_olive hl54 tc mb16 ">Generate recipe</h1>
+    <p class="c_olive st24 tc mb48">Got random stuff in your kitchen? Pop it in—we’ve got the perfect recipe waiting.</p>
+    <div class="ingredients st20">
+        <div class="olive_box df g32">
+            <div>
+                <p class="mb4">Ingredient</p>
+                <input type="text">
+            </div>
+            <div>
+                <p class="mb4">
+                    Serving size
+                </p>
+                <div class="df g8">
+                    <input type="text">
+                    <div class="selection st16">
+                        <div class="dropdown" (click)="toggleDropdown()">
+                            <span>{{ selected }}</span>
+                            <span class="arrow" [class.open]="isOpen">▲</span>
+                        </div>
+
+                        @if (isOpen) {
+                        <ul class="dropdown-menu">
+                            @for (unit of units; track unit) {
+                            <li (click)="select(unit, $event)">
+                                {{ unit }}
+                            </li>
+                            }
+                        </ul>
+                        }
+
+                    </div>
+                    <div>
+                        <img class="" src="img/button Add to.svg" alt="">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="olive_box"></div>
+    </div>
+</section>

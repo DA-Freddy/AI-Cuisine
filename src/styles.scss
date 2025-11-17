@@ -1,1 +1,63 @@
-/* You can add global styles to this file, and also import other style files */
+@use './styles/variables.scss' as *;
+@use './styles/flexboxes.scss' as *;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.olive_box {
+    padding: 24px;
+    border-radius: 20px;
+    background-color: #3960394D;
+    min-height: 300px;
+}
+
+.hl54 {
+    font-size: 54px;
+    font-weight: 600;
+    line-height: 65px;
+}
+
+.st24{
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.st20{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.st16{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+.mb4{
+    margin-bottom: 4px;
+}
+
+.mb16{
+    margin-bottom: 16px;
+}
+
+.mb48{
+    margin-bottom: 48px;
+}
+
+
+
+.tc{
+    text-align: center;
+}
+
+.c_olive{
+    color: $olive;
+}
+
+.c_romance{
+    color: $romance;
+}
